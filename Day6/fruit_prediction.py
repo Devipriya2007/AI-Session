@@ -1,6 +1,6 @@
 import math
 
-# Training examples: (weight in grams, width in cm) and the label
+
 train = [
     ((150, 7.0), "apple"), ((170, 7.4), "apple"), ((140, 6.8), "apple"),
     ((110, 4.0), "banana"), ((120, 3.8), "banana"), ((105, 4.2), "banana"),
