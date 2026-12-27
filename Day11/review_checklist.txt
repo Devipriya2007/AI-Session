@@ -1,0 +1,12 @@
+Day 11 – Agent Review Checklist
+
+1. Did it change only what I asked? Yes
+2. Do I understand each line? Yes
+3. Is any key or personal data inside? No
+4. Is a new package really needed? No
+5. Does it run and pass tests? Yes
+
+Three AI claims checked:
+1. Verified the agent's tool.
+2. Verified the goal check.
+3. Verified human approval.
